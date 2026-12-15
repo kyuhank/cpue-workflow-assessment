@@ -6,7 +6,7 @@ Fit the toy Schaefer model to index B with fixed intrinsic growth r = 0.25 and i
 
 **Inputs:** Joined index and catch `rows` in `runs/prepare_b/output.json`.
 
-**From:** [Prepare inputs B (`prepare_b`)](https://github.com/kyuhank/fisheries-workflow-assessment-demo/tree/main/jobs/prepare_b).
+**From:** [Prepare inputs B (`prepare_b`)](https://github.com/kyuhank/cpue-workflow-assessment/tree/main/jobs/prepare_b).
 
 **Settings:** Fixed `r = 0.25`.
 
@@ -22,4 +22,4 @@ make run JOB=assessment_b1 CONTEXT=/absolute/context.json OUT=/absolute/result
 library and writes `response.json` with `result` and `effects`. See the
 [job guide](../README.md) for context fields, runtime selection and saved-result rendering.
 
-[Saved report](https://kyuhank.github.io/fisheries-workflow-demo/example/assessment_b1/report.html) · [Run record](https://kyuhank.github.io/fisheries-workflow-demo/example/assessment_b1/record.json)
+[Saved report](https://kyuhank.github.io/cpue-workflow-demo/example/assessment_b1/report.html) · [Run record](https://kyuhank.github.io/cpue-workflow-demo/example/assessment_b1/record.json)

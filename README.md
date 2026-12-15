@@ -2,7 +2,7 @@
 
 These eight jobs join annual CPUE indices to catches, fit four fixed-growth
 Schaefer cases, then compare and report their biomass trajectories. The
-[coordinator](https://github.com/kyuhank/fisheries-workflow-demo) loads an exact
+[coordinator](https://github.com/kyuhank/cpue-workflow-demo) loads an exact
 source revision and preserves the producing inputs and code bytes.
 
 The current public-data example combines a selected Fiji fleet CPUE index with
